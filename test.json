@@ -1,11 +1,11 @@
 {
-  "version": "1.31",
+  "version": "1.32",
   "launcher": 1,
   "py": "cpython-313",
-  "url": "handoff-1.31.app",
+  "url": "handoff-1.32.app",
   "zip": {
-    "url": "https://github.com/hugoflying/handoff-releases/releases/download/v1.31/Handoff-1.31.zip",
-    "sha256": "0c9ee3bbbf946a46cea8e038338eaa25d9e777d904f4c14d3b86c3cd6e55d5ad",
-    "sig": "U98cE9g+6GIjKoEbg+zBbbeFtcUOk+otIwczzXwHUWGzQDJbML7XTl/YRN6yda449lZO33N93h5yN6MCXaEGAw=="
+    "url": "https://github.com/hugoflying/handoff-releases/releases/download/v1.32/Handoff-1.32.zip",
+    "sha256": "a80d569211108434638ac5b161f9a59bf3cad78a308dff7674bfdc57be38877d",
+    "sig": "EvFNBRhfddWkoyo0HUMrtUqwtUyKECLKPB7cF9PHNoHMTNjIlnsFFq54fFaVYkUm+RAaxzE+TBZlrsAhrJyeCg=="
   }
 }
